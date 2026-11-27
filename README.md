@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 À propos de moi  
+##  À propos de moi  
 🎓 Cycle ingénieur à l'**ESIGELEC** *(IA & Big Data)*  
 💡 Passionné par la **Data**, l'**IA**, l'**automatisation** et le **Cloud**  
 
